@@ -1,0 +1,1 @@
+APP_NAME = 'SE Sz1 Sem2 TS1'
